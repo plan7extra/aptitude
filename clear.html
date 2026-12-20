@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>임시 검증 저장소 정리</title>
+</head>
+<body>
+  <h1>임시 검증 저장소 정리</h1>
+  <pre id="out">running…</pre>
+  <script>
+    (function () {
+      var out = [];
+      try {
+        out.push("BEFORE apt_state_v1=" + String(localStorage.getItem("apt_state_v1")));
+        out.push("BEFORE apt_paid_v1=" + String(localStorage.getItem("apt_paid_v1")));
+        localStorage.removeItem("apt_state_v1");
+        localStorage.removeItem("apt_paid_v1");
+        out.push("AFTER apt_state_v1=" + String(localStorage.getItem("apt_state_v1")));
+        out.push("AFTER apt_paid_v1=" + String(localStorage.getItem("apt_paid_v1")));
+        out.push("REMAINING KEYS=" + Object.keys(localStorage).join(","));
+      } catch (e) {
+        out.push("ERROR " + e);
+      }
+      document.getElementById("out").textContent = out.join("\n");
+    })();
+  </script>
+</body>
+</html>
