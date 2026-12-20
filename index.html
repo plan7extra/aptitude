@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>초·중·고 적성검사 | 홀랜드 RIASEC 진로적성검사</title>
+  <meta name="description" content="초4~6·중1~3·고1~3 학년별 맞춤 30문항으로 홀랜드 RIASEC 6대 적성 유형과 다중지능, 추천 공부법·진로·직업군을 분석하는 적성검사." />
+  <meta name="theme-color" content="#0b2148" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-screen="start">
+  <div class="app-shell" id="app-shell">
+
+    <!-- ============================================================ -->
+    <!-- 시작 화면                                                     -->
+    <!-- ============================================================ -->
+    <section id="screen-start" class="screen">
+      <header class="hero">
+        <div class="hero-badge">홀랜드 RIASEC 이론 · 다중지능 연계 진로적성검사</div>
+        <h1>내 안의 적성,<br />30문항으로 찾아보세요</h1>
+        <p class="hero-sub">초4~6 · 중1~3 · 고1~3 학년별 전용 문항으로<br />6대 적성 유형과 추천 진로를 분석해 드려요.</p>
+      </header>
+
+      <!-- 공신력 · 신뢰 근거 (히어로 바로 아래 전면 배치) -->
+      <section class="trust-card" aria-labelledby="trust-title">
+        <div class="trust-head">
+          <span class="trust-eyebrow">TRUSTED ASSESSMENT DESIGN</span>
+          <h2 id="trust-title">검사 설계의 신뢰 근거</h2>
+        </div>
+        <ol class="trust-list">
+          <li class="trust-item">
+            <span class="trust-num">01</span>
+            <div>
+              <strong>학술 이론 기반 설계</strong>
+              <p>존 홀랜드(John L. Holland)의 <b>RIASEC 6대 직업흥미·적성 이론</b>에 하워드 가드너(Howard Gardner)의 <b>다중지능이론</b>을 연계해 문항과 해석을 구성했습니다.</p>
+            </div>
+          </li>
+          <li class="trust-item">
+            <span class="trust-num">02</span>
+            <div>
+              <strong>학년별 3단계 분리 문항 (총 90문항)</strong>
+              <p>초4~6 · 중1~3 · 고1~3의 발달 단계와 교과·진로 수준에 맞춘 <b>학년군별 30문항</b>을 각각 따로 설계했습니다.</p>
+            </div>
+          </li>
+          <li class="trust-item">
+            <span class="trust-num">03</span>
+            <div>
+              <strong>정량 채점 &amp; 조합 코드 분석</strong>
+              <p>6대 영역(<b>R·I·A·S·E·C</b>)을 각 5문항씩 균등 측정하는 <b>5점 리커트 척도</b>로 채점하고, 1·2순위 <b>조합 코드(30개 유형)</b>와 <b>6축 레이더</b>로 분석합니다.</p>
+            </div>
+          </li>
+        </ol>
+        <div class="trust-metrics" aria-label="검사 구성 요약">
+          <div><b>6</b><span>적성 영역</span></div>
+          <div><b>30</b><span>학년별 문항</span></div>
+          <div><b>5점</b><span>리커트 척도</span></div>
+          <div><b>30</b><span>조합 유형</span></div>
+        </div>
+      </section>
+
+      <!-- 학년군 선택 -->
+      <section class="card grade-card" aria-labelledby="grade-title">
+        <h2 class="card-title" id="grade-title">학년군을 선택해 주세요</h2>
+        <p class="card-sub">선택한 학년군의 발달 단계에 맞는 어휘와 상황으로 문항이 구성됩니다.</p>
+        <div class="grade-list" role="radiogroup" aria-labelledby="grade-title">
+          <button type="button" class="grade-option" data-grade="elem" role="radio" aria-checked="false">
+            <span class="grade-mark" aria-hidden="true">초</span>
+            <span class="grade-text">
+              <strong>초등 고학년 <em>초4~6</em></strong>
+              <small>수업 · 만들기 · 놀이 상황에 맞춘 30문항</small>
+            </span>
+            <span class="grade-check" aria-hidden="true"></span>
+          </button>
+          <button type="button" class="grade-option" data-grade="mid" role="radio" aria-checked="false">
+            <span class="grade-mark" aria-hidden="true">중</span>
+            <span class="grade-text">
+              <strong>중학생 <em>중1~3</em></strong>
+              <small>동아리 · 수행평가 · 진로체험 상황에 맞춘 30문항</small>
+            </span>
+            <span class="grade-check" aria-hidden="true"></span>
+          </button>
+          <button type="button" class="grade-option" data-grade="high" role="radio" aria-checked="false">
+            <span class="grade-mark" aria-hidden="true">고</span>
+            <span class="grade-text">
+              <strong>고등학생 <em>고1~3</em></strong>
+              <small>전공 · 탐구보고서 · 진학 상황에 맞춘 30문항</small>
+            </span>
+            <span class="grade-check" aria-hidden="true"></span>
+          </button>
+        </div>
+
+        <button type="button" id="start-btn" class="primary-btn" disabled>적성검사 시작하기</button>
+        <p class="flow-note">1~5번 문항 무료 체험 → 전체 30문항 정밀 리포트 <b>2,990원</b> (1회 결제)</p>
+        <div class="info-row">
+          <span>30문항 · 약 5분</span>
+          <span>회원가입 없음</span>
+          <span>결과 즉시 확인</span>
+        </div>
+      </section>
+    </section>
+
+    <!-- ============================================================ -->
+    <!-- 검사 화면                                                     -->
+    <!-- ============================================================ -->
+    <section id="screen-quiz" class="screen hidden" aria-live="polite">
+      <div class="quiz-head">
+        <div class="quiz-meta">
+          <span id="quiz-grade-pill" class="pill"></span>
+          <span id="quiz-count" class="quiz-count">1 / 30</span>
+        </div>
+        <div class="progress-track" id="progress-track" role="progressbar" aria-valuemin="0" aria-valuemax="30" aria-valuenow="1">
+          <div class="progress-fill" id="progress-fill"></div>
+        </div>
+      </div>
+
+      <div class="card question-card" id="question-card">
+        <div class="q-eyebrow">
+          <span id="q-num" class="q-num">Q1</span>
+          <span class="q-hint">나와 가까운 정도를 골라 주세요</span>
+        </div>
+        <h2 id="question-text" class="question-text"></h2>
+        <div class="options" id="options" role="radiogroup" aria-labelledby="question-text"></div>
+      </div>
+
+      <div class="quiz-nav">
+        <button type="button" id="prev-btn" class="ghost-btn">← 이전</button>
+        <button type="button" id="next-btn" class="secondary-btn" disabled>다음 →</button>
+      </div>
+    </section>
+
+    <!-- ============================================================ -->
+    <!-- 페이월 (5문항 완료 후)                                         -->
+    <!-- ============================================================ -->
+    <section id="screen-paywall" class="screen hidden">
+      <div class="quiz-head">
+        <div class="quiz-meta">
+          <span id="pay-grade-pill" class="pill"></span>
+          <span class="quiz-count">5 / 30 · 1단계 완료</span>
+        </div>
+        <div class="progress-track" aria-hidden="true">
+          <div class="progress-fill progress-fill--paywall"></div>
+        </div>
+      </div>
+
+      <!-- 중간 맛보기 피드백 -->
+      <div class="card teaser-card" aria-labelledby="teaser-title">
+        <div class="teaser-badge">중간 분석 완료 · 맛보기 피드백</div>
+        <div class="teaser-top">
+          <span class="teaser-mark" id="teaser-mark" aria-hidden="true">I</span>
+          <div>
+            <div class="teaser-kicker">초반 5문항에서 먼저 감지된 성향</div>
+            <h2 class="teaser-title" id="teaser-title"></h2>
+          </div>
+        </div>
+        <p class="teaser-tagline" id="teaser-tagline"></p>
+        <p class="teaser-desc" id="teaser-desc">나머지 25문항을 모두 풀면 <b>6대 영역 정밀 분석</b>과 <b>추천 학과·직업군 리포트</b>가 완성됩니다.</p>
+        <p class="teaser-note">* 1~5번은 5개 유형을 1문항씩 맛보는 예비 문항이에요. 6번 문항부터 6개 유형을 각 5문항씩 정밀 측정합니다.</p>
+      </div>
+
+      <!-- 결제 게이트 -->
+      <div class="card paywall-card">
+        <div class="pw-head">
+          <h2>정밀 적성 리포트</h2>
+          <div class="pw-price">
+            <span class="pw-amount">2,990<span>원</span></span>
+            <span class="pw-once">1회 결제</span>
+          </div>
+        </div>
+        <p class="pw-trust">홀랜드 RIASEC + 다중지능 연계 · 학년별 전용 30문항 · 6대 영역 각 5문항 균등 측정</p>
+        <ul class="pw-list">
+          <li>나머지 25문항 정밀 검사 (6대 영역 각 5문항)</li>
+          <li>6축 레이더 차트 + 영역별 점수·비율 분석</li>
+          <li>학년군 맞춤 추천 공부법 · 동아리 · 진로 가이드</li>
+          <li>추천 대학 계열·학과와 어울리는 직업군 TOP 6</li>
+          <li>1·2순위 조합 코드 성향 리포트 (30개 유형)</li>
+        </ul>
+        <button type="button" id="pay-btn" class="primary-btn pay-btn">2,990원 결제하고 이어서 풀기</button>
+        <p class="pw-methods">신용카드 · 카카오페이 · 네이버페이 등 간편결제 (페이앱 안전결제)</p>
+        <p class="pw-resume">결제가 완료되면 1~5번 응답은 그대로 유지된 채 <b>6번 문항부터 자동으로 이어집니다.</b></p>
+        <button type="button" id="pay-back-btn" class="link-btn">← 이전 문항 확인하기</button>
+      </div>
+    </section>
+
+    <!-- ============================================================ -->
+    <!-- 결과 화면                                                     -->
+    <!-- ============================================================ -->
+    <section id="screen-result" class="screen hidden">
+      <!-- 대표 코드 & 요약 -->
+      <div class="result-hero">
+        <div class="res-hero-top">
+          <span id="res-grade-pill" class="pill pill-light"></span>
+          <span class="res-hero-tag">적성검사 결과 리포트</span>
+        </div>
+        <div class="res-code-row">
+          <span id="res-code" class="res-code">IA</span><span class="res-code-unit">형</span>
+          <span id="res-combo-name" class="res-combo-name">탐구-예술형</span>
+        </div>
+        <p id="res-summary" class="res-summary"></p>
+        <div id="res-keywords" class="res-keywords"></div>
+      </div>
+
+      <!-- 6대 적성 레이더 -->
+      <div class="card">
+        <h2 class="sec-title"><span class="sec-idx">01</span>6대 적성 유형 프로필</h2>
+        <p class="sec-sub">RIASEC 6대 영역을 각 5문항씩 측정한 점수입니다. (영역별 25점 만점)</p>
+        <div class="radar-wrap" id="res-radar"></div>
+        <p class="radar-caption">R 실천 · I 탐구 · A 예술 · S 사회 · E 진취 · C 관습</p>
+        <div class="score-list" id="res-scores"></div>
+      </div>
+
+      <!-- 강점 역량 · 다중지능 -->
+      <div class="card">
+        <h2 class="sec-title"><span class="sec-idx">02</span>강점 역량 · 다중지능</h2>
+        <div class="mi-box">
+          <div class="mi-label">주요 다중지능 (가드너 이론 연계)</div>
+          <div class="mi-name" id="res-mi-name"></div>
+          <p class="mi-desc" id="res-mi-desc"></p>
+        </div>
+        <ul class="check-list" id="res-strengths"></ul>
+        <div class="secondary-box">
+          <div class="secondary-label">함께 나타난 보조 유형</div>
+          <div class="secondary-head">
+            <span id="res-secondary-badge" class="type-badge">A</span>
+            <span id="res-secondary-name"></span>
+          </div>
+          <p id="res-secondary-desc"></p>
+        </div>
+      </div>
+
+      <!-- 추천 공부법 -->
+      <div class="card">
+        <h2 class="sec-title"><span class="sec-idx">03</span>추천 공부법</h2>
+        <p class="sec-sub" id="res-study-sub"></p>
+        <ul class="num-list" id="res-study"></ul>
+      </div>
+
+      <!-- 학년군 맞춤 진로 가이드 -->
+      <div class="card">
+        <h2 class="sec-title"><span class="sec-idx">04</span><span id="res-guide-title">학년군 맞춤 진로 가이드</span></h2>
+        <h3 class="sub-title" id="res-activity-title">동아리 · 체험 활동 추천</h3>
+        <ul class="chip-list" id="res-activities"></ul>
+        <h3 class="sub-title" id="res-path-title">진로 탐색 포인트</h3>
+        <ul class="bullet-list" id="res-path"></ul>
+      </div>
+
+      <!-- 어울리는 직업군 -->
+      <div class="card">
+        <h2 class="sec-title"><span class="sec-idx">05</span>어울리는 직업군 TOP 6</h2>
+        <p class="sec-sub" id="res-jobs-sub"></p>
+        <ol class="job-list" id="res-careers"></ol>
+      </div>
+
+      <!-- 유의 사항 -->
+      <div class="notice-card">
+        <h3>검사 안내 · 유의 사항</h3>
+        <p>본 검사는 존 홀랜드(John L. Holland)의 <b>RIASEC 직업흥미·적성 이론</b>과 하워드 가드너(Howard Gardner)의 <b>다중지능이론</b>을 바탕으로 본 서비스가 <b>자체 설계한 간이 적성 검사</b>이며, 심리검사 전문기관의 공식 표준화 검사나 의학적 진단 도구가 아닙니다.</p>
+        <p>결과는 자기 이해와 진로 탐색을 돕기 위한 참고 자료입니다. 더 정밀한 진로 설계를 원한다면 한국직업능력연구원 <b>커리어넷(www.career.go.kr)</b>의 진로검사와 <b>학교 진로상담 선생님</b>의 상담을 함께 활용하시길 권합니다.</p>
+        <p>검사 응답은 서버로 전송되지 않으며, 결과 확인을 위해 지금 쓰는 기기(브라우저)에만 저장됩니다.</p>
+      </div>
+
+      <div class="action-row">
+        <button type="button" id="retry-btn" class="primary-btn">다시 검사하기</button>
+        <button type="button" id="change-grade-btn" class="secondary-btn">학년 바꾸기</button>
+      </div>
+    </section>
+
+    <!-- 공통 푸터 (하단 미니 광고 슬롯 1개) -->
+    <footer class="footer" id="app-footer">
+      <!-- 추후 Google AdSense 연결을 위한 플레이스홀더 -->
+      <div class="ad-slot" id="ad-bottom" aria-label="광고 영역"><span>AD</span></div>
+      <p class="footer-note">본 검사는 홀랜드 RIASEC 이론 기반 자체 설계 문항으로 만든 참고용 적성검사입니다.</p>
+      <p class="footer-copy">© 2026 초·중·고 적성검사 · 무료 체험 5문항 / 정밀 리포트 2,990원</p>
+    </footer>
+  </div>
+
+  <!-- 결제 안내 모달 -->
+  <div id="pay-modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="pay-modal-title">
+    <div class="modal-backdrop" id="pay-modal-backdrop"></div>
+    <div class="modal-card">
+      <div class="modal-icon">💳</div>
+      <h3 id="pay-modal-title"></h3>
+      <p id="pay-modal-desc"></p>
+      <button type="button" id="pay-modal-close" class="secondary-btn">확인</button>
+    </div>
+  </div>
+
+  <!-- 결제 팝업 복귀 화면 (?paid=1 in popup) -->
+  <div id="popup-done" class="popup-done hidden">
+    <div class="popup-done-card">
+      <div class="modal-icon">✅</div>
+      <h2>결제가 완료되었습니다</h2>
+      <p>원래 검사 창으로 돌아가 <b>6번 문항부터</b> 자동으로 이어집니다.<br />이 창은 잠시 후 자동으로 닫힙니다.</p>
+      <button type="button" id="popup-close-btn" class="primary-btn">창 닫고 검사 이어가기</button>
+      <span id="popup-hint" class="popup-hint"></span>
+    </div>
+  </div>
+
+  <script src="questions.js"></script>
+  <script src="results.js"></script>
+  <!-- 페이앱 JS API (lite v2) -->
+  <script src="https://lite.payapp.kr/public/api/v2/payapp-lite.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
