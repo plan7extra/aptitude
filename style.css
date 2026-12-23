@@ -1341,3 +1341,6 @@ body.promo-active .promo-off-only { display: none !important; }
 .flow-note .promo-only s,
 .footer-copy .promo-only s { color: #7d879b; }
 .flow-note .promo-only b { color: #d61f26; font-weight: 900; }
+
+/* 특가 결제 버튼 문구가 '↓)'만 다음 줄로 떨어지지 않도록 */
+body.promo-active #pay-btn { word-break: keep-all; line-height: 1.45; }
