@@ -387,6 +387,13 @@
       return;
     }
 
+    // GA4: 결제 버튼 클릭 이벤트 (gtag가 없거나 오류가 나도 결제 흐름에는 영향 없음)
+    try {
+      if (typeof gtag === "function") {
+        gtag("event", "begin_checkout", { item_name: PAYAPP_CONFIG.goodname, value: PAYAPP_CONFIG.price, currency: "KRW" });
+      }
+    } catch (e) {}
+
     try {
       PayApp.payrequest({
         userid: PAYAPP_CONFIG.userid,
